@@ -58,7 +58,7 @@ Carmo Silveirinha Tiago 2TL1
 
 ### Conclusion des pour et contre :
 
-Bien que l’IA ait montré une grande efficacité pour certaines tâches comme la structuration initiale et les ajouts simples, elle présente des limites dans le suivi des demandes multiples ou dans des projets complexes
+Bien que l’IA ait montré une grande efficacité pour certaines tâches comme la structuration initiale et les ajouts simples, elle présente des limites dans le suivi des demandes multiples ou dans des projets complexes.
 
 
 
