@@ -1,5 +1,7 @@
 Carmo Silveirinha Tiago 2TL1
 
+Ce travail a été réalisé à l'aide d'une IA
+
 [Lien vers le dossier du code ](https://github.com/Yolino/DEV-2-T201-SCRIPT-PERSO)
 
 [Lien vers la vidéo ](https://ephec-my.sharepoint.com/:v:/g/personal/he202353_students_ephec_be/EeqGoaoSyJxBnnWTPx7YJIEBDjDvVt9vXXvZtip26jujhw?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=7hE3IK)
